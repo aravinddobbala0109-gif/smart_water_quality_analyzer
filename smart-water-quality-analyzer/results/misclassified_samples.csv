@@ -1,0 +1,5 @@
+Sample_ID,pH,Dissolved_Oxygen_mg_L,BOD5_mg_L,COD_mg_L,Turbidity_NTU,TDS_mg_L,Nitrate_mg_L,Temperature_C,Water_Quality_Category,Reference_Assessment,Predicted_Category
+854,7.72,2.92,2.73,75.79,9.19,1693.2,23.05,27.7,Poor,Multiple_parameters_outside_reference,Moderate
+903,7.1,5.98,2.21,37.24,1.44,975.1,39.97,21.2,Moderate,Multiple_parameters_outside_reference,Good
+962,9.34,1.65,2.05,75.39,5.29,1781.1,33.21,31.3,Poor,Multiple_parameters_outside_reference,Moderate
+983,6.53,6.87,1.9,54.98,0.92,1173.9,38.03,23.7,Moderate,Some_parameters_outside_reference,Good

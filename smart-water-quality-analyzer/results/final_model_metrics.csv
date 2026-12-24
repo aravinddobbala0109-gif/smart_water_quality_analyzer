@@ -1,0 +1,5 @@
+Metric,Score
+Accuracy,0.98
+Macro Precision,0.9803879154949889
+Macro Recall,0.979948741142771
+Macro F1,0.9800195853312622
